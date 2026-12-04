@@ -2017,12 +2017,24 @@
 
   function hydrateEmbeddedAssets() {
     const assets = getEmbeddedAssets();
-    document.querySelectorAll('img[data-asset="logo"]').forEach((img) => {
-      if (assets.logoDataUrl) img.src = assets.logoDataUrl;
-    });
-    document.querySelectorAll('img[data-asset="signature"]').forEach((img) => {
-      if (assets.signatureDataUrl) img.src = assets.signatureDataUrl;
-    });
+    const attachFallback = (selector, fallbackUrl) => {
+      if (!fallbackUrl) return;
+      document.querySelectorAll(selector).forEach((img) => {
+        if (img.dataset.fallbackBound) return;
+        img.dataset.fallbackBound = "true";
+        img.addEventListener("error", () => {
+          if (img.src !== fallbackUrl) {
+            img.src = fallbackUrl;
+          }
+        });
+        if (img.complete && img.naturalWidth === 0) {
+          img.src = fallbackUrl;
+        }
+      });
+    };
+
+    attachFallback('img[data-asset="logo"]', assets.logoDataUrl);
+    attachFallback('img[data-asset="signature"]', assets.signatureDataUrl);
   }
 
   function init() {
