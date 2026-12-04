@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Foundations Hub — Mini E-Learning Portal</title>
+  <meta name="description" content="Introduction to Web and Mobile Applications: interactive lessons on Website Builders, Mobile Productivity Apps, and Cloud, IoT & AI." />
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAADAFBMVEUSGTMRIjsSKUUAAAASNk8MF0lNVuwPt+lLS+sSV24N1u4RSGgOx+o6OsUuuOg1ObQSRFlKZutRV9IwuNMPquYP5/MOqdksxegvNo8YJm8xqOxGSbIu5/RGd+kStdowl9BPZ9NJSM41l+ss1+0TZXguh644huoyqM0vmK8vw9lO6PE2Ra8Xdo4UG2gUWY1IVrUSGTMjKHMPN2lKdtIzWMwSaIk7ZugHDUgWGDUwRZQ6Q8cEDTUjSGg4ZtUxV64AAFVv9PkshJYqZ5Fu5vHO+/5P9PozZKpNt9AlZnUkWG5FhOhO2ewtdo1Et+ZGp9NKx+hBO8oxproy9PonLYgveKuw9vwBATmO9fnq+P4R8/ZIl9QWl9AZhJcSxt1Pp7UrV5JMxtIaZakShtASGDJr2ugpM3lIh9QUiLASGDQyh9USGTQ6e+ZpytcRGDQ1ddMQRpEVdK8Zl7KS6PIhQ1sVVaot1dwAVVUhNlJQmK1GZrsYmuNIpuqq6fc6XecMfcYjJ09M1NxutsqHydSQ2uoQR6RGlOUFNzcskpshGTFLh5YzsrxKd4gLUFsSIThCQ5hAPrRQtboWcH1kZ+Sm2OZiZ9cWp7geOoJPjKEeKYwRDhoVGTULFx0TJjoP094UIjgLIDqPuspq1N1tpLJBd7gscntinLCy1t0v591jcOJkctw/Rupjp8F4ub4UGIgLIDlgXPAjJDmHzekhH0aox9AekJ8PIDcUIDTR7/0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC6gz4KAAABAHRSTlP+/v8A//////////////////////////////////////////////////////////+z/////////xH///////8D/////////////////////////////wb///////////////9L/////3f/wv//g///////////A////////////////////wX///////+0////////////////P/8V/0mE///////////////////C////////dz//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwDfR2AAAEXFJREFUeNrFW4dfG9m1Ho1nDMOAJDTASEioWJIlISFAQnRkJNEREEzbpa+NwQXjFpe1vc8ta2dLtiZbkt305L3kveT19/69d869d0YSZrOokHcWy/4txt93vlPvlYY7VWDn8KX3+vWrXAXMUGB//dWvvtEhcsadOmS9lzu4yqMz+8l/f3MYjyt0/2JHuajfAZ3j8MtCEQoUWO6osMdHU+j9LgUunpj0h+yXRxA4V5b7OXiNAK+j8fp/OetY1sOgK9DbURHP+e8z8rfEjt5CBe6VKX/ON/54DAyGiwCap0BvxQL/ncACbyig0JunwPJyR4UIFEKC0d8QHr/yJfjJy5c5BSqEfxg9z/gn/P1DQejQFDhXbv29Bi+8bvyTJzkRyF/nIA3OUQV6K+u/cJTdv69FRJeA414SBc6d6jh5fE2HQgIdAM7dO/XzE8M3EyN/EszZyUNZCD/8P6fucfeWr1YsAQqAGTwSuA+v2WfZ1wlcfXmPKzMD8t3P4cuSDC8ywR8UhEGzObWdMguHmhH8eC/kwOXyCRzGF9IpSQZ8eRJeBwfh5dV28MO8NNAJXD7FLXdUiICGj34/2PTJEqggUwJScOcTiSZDQSFCGr7keiuMj6GP7O+kAF8CQxEAf9tnloUjCHDfcNcrm4D3BbMU+SST2Q76pEnKwbeZ2Y5IMpbCa50A4C9XJgNz/k8+2B/OTGd2xrMSUJDkyHhmeh1SArgRCoUSXOaulhuBfHwsPsn3ajszPD0f8aH7UkQZbb3lk+QYUBDuvEbgannoPEfGXF747wzKZmn9aSYlUVt/Otyq+LAmaAReS4JyCOA/NJmOypQCdh7I+TtmkH1z3Mfwp0eHt6EisCgL+rGhHAbsB0WelxdXZ2f9EvuXwXl50DwJuZcFASYg/YI7w8OYgKQnvU6grOUTCMS2AN4YGJ9dxBIbNA++l5YmMfF9EpYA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" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAADAFBMVEUSGTMRIjsSKUUAAAASNk8MF0lNVuwPt+lLS+sSV24N1u4RSGgOx+o6OsUuuOg1ObQSRFlKZutRV9IwuNMPquYP5/MOqdksxegvNo8YJm8xqOxGSbIu5/RGd+kStdowl9BPZ9NJSM41l+ss1+0TZXguh644huoyqM0vmK8vw9lO6PE2Ra8Xdo4UG2gUWY1IVrUSGTMjKHMPN2lKdtIzWMwSaIk7ZugHDUgWGDUwRZQ6Q8cEDTUjSGg4ZtUxV64AAFVv9PkshJYqZ5Fu5vHO+/5P9PozZKpNt9AlZnUkWG5FhOhO2ewtdo1Et+ZGp9NKx+hBO8oxproy9PonLYgveKuw9vwBATmO9fnq+P4R8/ZIl9QWl9AZhJcSxt1Pp7UrV5JMxtIaZakShtASGDJr2ugpM3lIh9QUiLASGDQyh9USGTQ6e+ZpytcRGDQ1ddMQRpEVdK8Zl7KS6PIhQ1sVVaot1dwAVVUhNlJQmK1GZrsYmuNIpuqq6fc6XecMfcYjJ09M1NxutsqHydSQ2uoQR6RGlOUFNzcskpshGTFLh5YzsrxKd4gLUFsSIThCQ5hAPrRQtboWcH1kZ+Sm2OZiZ9cWp7geOoJPjKEeKYwRDhoVGTULFx0TJjoP094UIjgLIDqPuspq1N1tpLJBd7gscntinLCy1t0v591jcOJkctw/Rupjp8F4ub4UGIgLIDlgXPAjJDmHzekhH0aox9AekJ8PIDcUIDTR7/0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC6gz4KAAABAHRSTlP+/v8A//////////////////////////////////////////////////////////+z/////////xH///////8D/////////////////////////////wb///////////////9L/////3f/wv//g///////////A////////////////////wX///////+0////////////////P/8V/0mE///////////////////C////////dz//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwDfR2AAAEXFJREFUeNrFW4dfG9m1Ho1nDMOAJDTASEioWJIlISFAQnRkJNEREEzbpa+NwQXjFpe1vc8ta2dLtiZbkt305L3kveT19/69d869d0YSZrOokHcWy/4txt93vlPvlYY7VWDn8KX3+vWrXAXMUGB//dWvvtEhcsadOmS9lzu4yqMz+8l/f3MYjyt0/2JHuajfAZ3j8MtCEQoUWO6osMdHU+j9LgUunpj0h+yXRxA4V5b7OXiNAK+j8fp/OetY1sOgK9DbURHP+e8z8rfEjt5CBe6VKX/ON/54DAyGiwCap0BvxQL/ncACbyig0JunwPJyR4UIFEKC0d8QHr/yJfjJy5c5BSqEfxg9z/gn/P1DQejQFDhXbv29Bi+8bvyTJzkRyF/nIA3OUQV6K+u/cJTdv69FRJeA414SBc6d6jh5fE2HQgIdAM7dO/XzE8M3EyN/EszZyUNZCD/8P6fucfeWr1YsAQqAGTwSuA+v2WfZ1wlcfXmPKzMD8t3P4cuSDC8ywR8UhEGzObWdMguHmhH8eC/kwOXyCRzGF9IpSQZ8eRJeBwfh5dV28MO8NNAJXD7FLXdUiICGj34/2PTJEqggUwJScOcTiSZDQSFCGr7keiuMj6GP7O+kAF8CQxEAf9tnloUjCHDfcNcrm4D3BbMU+SST2Q76pEnKwbeZ2Y5IMpbCa50A4C9XJgNz/k8+2B/OTGd2xrMSUJDkyHhmeh1SArgRCoUSXOaulhuBfHwsPsn3ajszPD0f8aH7UkQZbb3lk+QYUBDuvEbgannoPEfGXF747wzKZmn9aSYlUVt/Otyq+LAmaAReS4JyCOA/NJmOypQCdh7I+TtmkH1z3Mfwp0eHt6EisCgL+rGhHAbsB0WelxdXZ2f9EvuXwXl50DwJuZcFASYg/YI7w8OYgKQnvU6grOUTCMS2AN4YGJ9dxBIbNA++l5YmMfF9EpYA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" />
+
+  <!-- Google Fonts: Plus Jakarta Sans (headings), Inter (UI/body), JetBrains Mono (badges/code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Non-module scripts so opening index.html directly via file:// works without CORS errors -->
+  <script src="cert-assets.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Skip link for keyboard navigation -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =========================================================
+       AUTHENTICATION PAGE (LOG IN & CREATE ACCOUNT)
+       ========================================================= -->
+  <section id="auth-screen" class="auth-screen no-print" aria-labelledby="auth-brand-title">
+    <div class="auth-topbar">
+      <div class="brand">
+        <span class="brand-mark brand-mark--logo" aria-hidden="true">
+          <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="logo" alt="" class="brand-logo-img" />
+        </span>
+        <div class="brand-text">
+          <span id="auth-brand-title" class="brand-title">Digital Foundations Hub</span>
+          <span class="brand-subtitle">Student Learning Portal</span>
+        </div>
+      </div>
+
+      <button type="button" id="auth-theme-toggle-btn" class="btn btn-secondary btn-sm" aria-pressed="false">
+        <span class="theme-icon-sun" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </span>
+        <span class="theme-icon-moon" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </span>
+        <span id="auth-theme-label">Dark Mode</span>
+      </button>
+    </div>
+
+    <div class="auth-layout">
+      <div class="auth-intro">
+        <span class="eyebrow-pill">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+          </svg>
+          <span>Secure Student Access</span>
+        </span>
+        <h1 class="auth-heading">Welcome to Digital Foundations Hub</h1>
+        <p class="auth-lead">
+          Sign in to track your module progress, save your launch checklist, and earn your printable course certificate for <strong>Introduction to Web and Mobile Applications</strong>.
+        </p>
+
+        <div class="auth-highlights">
+          <div class="auth-highlight-item">
+            <span class="auth-highlight-dot" aria-hidden="true"></span>
+            <span>3 interactive modules covering Web, Mobile &amp; Cloud/AI</span>
+          </div>
+          <div class="auth-highlight-item">
+            <span class="auth-highlight-dot" aria-hidden="true"></span>
+            <span>Auto-saved progress &amp; personal quiz score history</span>
+          </div>
+          <div class="auth-highlight-item">
+            <span class="auth-highlight-dot" aria-hidden="true"></span>
+            <span>Personalized PDF certificate on passing (60%+)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card auth-card">
+        <!-- Auth Mode Switcher: Log In / Create Account -->
+        <div class="auth-tabs" role="tablist" aria-label="Account access mode">
+          <button type="button" class="auth-tab is-active" role="tab" aria-selected="true" id="tab-login" data-auth-tab="login">
+            Log In
+          </button>
+          <button type="button" class="auth-tab" role="tab" aria-selected="false" id="tab-register" data-auth-tab="register">
+            Create Account
+          </button>
+        </div>
+
+        <!-- Inline Auth Alert -->
+        <div id="auth-alert" class="auth-alert" role="alert" hidden></div>
+
+        <!-- Log In Form -->
+        <form id="login-form" class="auth-form" novalidate>
+          <div class="form-field">
+            <label for="login-email" class="input-label">Email Address</label>
+            <input
+              type="email"
+              id="login-email"
+              class="text-input"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="login-password" class="input-label">Password</label>
+            <div class="password-input-wrap">
+              <input
+                type="password"
+                id="login-password"
+                class="text-input"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required
+              />
+              <button type="button" class="password-toggle-btn" data-toggle-password="login-password" aria-label="Show password">
+                Show
+              </button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg auth-submit-btn">
+            <span>Log In to Portal</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </button>
+
+          <p class="auth-switch-hint">
+            New to the course?
+            <button type="button" class="inline-link-btn" data-auth-tab="register">Create an account</button>
+          </p>
+        </form>
+
+        <!-- Create Account Form -->
+        <form id="register-form" class="auth-form" hidden novalidate>
+          <div class="form-field">
+            <label for="register-name" class="input-label">Full Name</label>
+            <input
+              type="text"
+              id="register-name"
+              class="text-input"
+              placeholder="e.g., Alex Morgan"
+              autocomplete="name"
+              maxlength="60"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="register-email" class="input-label">Email Address</label>
+            <input
+              type="email"
+              id="register-email"
+              class="text-input"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="register-password" class="input-label">Password</label>
+            <div class="password-input-wrap">
+              <input
+                type="password"
+                id="register-password"
+                class="text-input"
+                placeholder="At least 6 characters"
+                autocomplete="new-password"
+                minlength="6"
+                required
+              />
+              <button type="button" class="password-toggle-btn" data-toggle-password="register-password" aria-label="Show password">
+                Show
+              </button>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="register-confirm" class="input-label">Confirm Password</label>
+            <div class="password-input-wrap">
+              <input
+                type="password"
+                id="register-confirm"
+                class="text-input"
+                placeholder="Re-enter your password"
+                autocomplete="new-password"
+                minlength="6"
+                required
+              />
+              <button type="button" class="password-toggle-btn" data-toggle-password="register-confirm" aria-label="Show password">
+                Show
+              </button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg auth-submit-btn">
+            <span>Create Account &amp; Start</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </button>
+
+          <p class="auth-switch-hint">
+            Already have an account?
+            <button type="button" class="inline-link-btn" data-auth-tab="login">Log in instead</button>
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Portal Shell (shown once signed in) -->
+  <div id="portal-wrapper" hidden>
+
+  <!-- Mobile top header (visible < 768px) -->
+  <header class="mobile-header no-print">
+    <button
+      type="button"
+      id="mobile-menu-btn"
+      class="icon-btn"
+      aria-label="Open navigation menu"
+      aria-controls="sidebar"
+      aria-expanded="false"
+    >
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6" />
+        <line x1="3" y1="12" x2="21" y2="12" />
+        <line x1="3" y1="18" x2="21" y2="18" />
+      </svg>
+    </button>
+    <div class="mobile-brand">
+      <span class="brand-mark brand-mark--sm brand-mark--logo" aria-hidden="true">
+        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="logo" alt="" class="brand-logo-img" />
+      </span>
+      <span class="mobile-brand-title">Digital Foundations Hub</span>
+    </div>
+    <span id="mobile-progress-pill" class="progress-pill" aria-label="Course progress">0%</span>
+  </header>
+
+  <!-- Mobile backdrop overlay -->
+  <div id="sidebar-backdrop" class="sidebar-backdrop no-print" hidden></div>
+
+  <div class="app-shell">
+    <!-- Fixed Left Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar no-print" aria-label="Course navigation">
+      <div class="sidebar-header">
+        <div class="brand">
+          <span class="brand-mark brand-mark--logo" aria-hidden="true">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="logo" alt="" class="brand-logo-img" />
+          </span>
+          <div class="brand-text">
+            <span class="brand-title">Digital Foundations</span>
+            <span class="brand-subtitle">Learning Hub</span>
+          </div>
+        </div>
+        <button
+          type="button"
+          id="sidebar-close-btn"
+          class="icon-btn sidebar-close-btn"
+          aria-label="Close navigation menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Overall Progress Widget -->
+      <div class="sidebar-progress" aria-label="Overall course progress">
+        <div class="sidebar-progress-top">
+          <span class="sidebar-progress-label">Course Progress</span>
+          <span id="sidebar-progress-pct" class="sidebar-progress-pct">0%</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="sidebar-progressbar">
+          <div class="progress-fill" id="sidebar-progress-fill" style="width: 0%;"></div>
+        </div>
+        <div id="sidebar-milestones" class="progress-milestones" aria-label="Course milestones">
+          <span class="milestone-pip" data-milestone="module-1" title="Module 1">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+            <span>M1</span>
+          </span>
+          <span class="milestone-pip" data-milestone="module-2" title="Module 2">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+            <span>M2</span>
+          </span>
+          <span class="milestone-pip" data-milestone="module-3" title="Module 3">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+            <span>M3</span>
+          </span>
+          <span class="milestone-pip" data-milestone="quiz" title="Final Quiz">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+            <span>Quiz</span>
+          </span>
+        </div>
+        <p id="sidebar-progress-hint" class="sidebar-progress-hint">0 of 4 milestones complete</p>
+      </div>
+
+      <!-- Navigation Links -->
+      <nav class="sidebar-nav" aria-label="Course sections">
+        <ul class="nav-list">
+          <li>
+            <button type="button" class="nav-link is-active" data-view="overview" aria-current="page">
+              <span class="nav-link-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="9" rx="1.5" />
+                  <rect x="14" y="3" width="7" height="5" rx="1.5" />
+                  <rect x="14" y="12" width="7" height="9" rx="1.5" />
+                  <rect x="3" y="16" width="7" height="5" rx="1.5" />
+                </svg>
+              </span>
+              <span class="nav-link-text">Overview</span>
+              <span class="nav-badge" data-badge-for="overview" aria-label="Course status">
+                <svg class="badge-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-link" data-view="module-1">
+              <span class="nav-link-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+              </span>
+              <span class="nav-link-text">
+                <span class="nav-kicker">Module 1</span>
+                <span class="nav-title">Blogs &amp; Portfolios</span>
+              </span>
+              <span class="nav-badge" data-badge-for="module-1" aria-label="Not completed">
+                <svg class="badge-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-link" data-view="module-2">
+              <span class="nav-link-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="2" width="14" height="20" rx="2" />
+                  <line x1="12" y1="18" x2="12.01" y2="18" />
+                </svg>
+              </span>
+              <span class="nav-link-text">
+                <span class="nav-kicker">Module 2</span>
+                <span class="nav-title">Mobile Productivity</span>
+              </span>
+              <span class="nav-badge" data-badge-for="module-2" aria-label="Not completed">
+                <svg class="badge-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-link" data-view="module-3">
+              <span class="nav-link-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+                </svg>
+              </span>
+              <span class="nav-link-text">
+                <span class="nav-kicker">Module 3</span>
+                <span class="nav-title">Cloud, IoT &amp; AI</span>
+              </span>
+              <span class="nav-badge" data-badge-for="module-3" aria-label="Not completed">
+                <svg class="badge-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-link" data-view="quiz">
+              <span class="nav-link-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+              </span>
+              <span class="nav-link-text">
+                <span class="nav-kicker">Assessment</span>
+                <span class="nav-title">Final Quiz</span>
+              </span>
+              <span class="nav-badge" data-badge-for="quiz" aria-label="Not passed">
+                <svg class="badge-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Sidebar Footer Controls -->
+      <div class="sidebar-footer">
+        <div class="sidebar-user-card" aria-label="Signed in student">
+          <span id="sidebar-user-avatar" class="user-avatar" aria-hidden="true">ST</span>
+          <div class="user-meta">
+            <span id="sidebar-user-name" class="user-name">Student</span>
+            <span id="sidebar-user-email" class="user-email">student@digitalfoundations.edu</span>
+          </div>
+        </div>
+
+        <button type="button" id="theme-toggle-btn" class="sidebar-control-btn" aria-pressed="false">
+          <span class="theme-icon-sun" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+          </span>
+          <span class="theme-icon-moon" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </span>
+          <span id="theme-toggle-label">Dark Mode</span>
+        </button>
+
+        <button type="button" id="reset-progress-btn" class="sidebar-control-btn sidebar-control-btn--danger">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="1 4 1 10 7 10" />
+            <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10" />
+          </svg>
+          <span>Reset Progress</span>
+        </button>
+
+        <button type="button" id="logout-btn" class="sidebar-control-btn sidebar-control-btn--danger">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+            <polyline points="16 17 21 12 16 7" />
+            <line x1="21" y1="12" x2="9" y2="12" />
+          </svg>
+          <span>Log Out</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Scrollable Main Content Area -->
+    <main id="main-content" class="main-content" tabindex="-1">
+      <button
+        type="button"
+        id="desktop-sidebar-open-btn"
+        class="desktop-sidebar-open-btn no-print"
+        aria-label="Open navigation sidebar"
+        aria-controls="sidebar"
+        aria-expanded="false"
+      >
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="2" />
+          <line x1="9" y1="3" x2="9" y2="21" />
+        </svg>
+        <span>Menu</span>
+      </button>
+      <div class="content-container">
+
+        <!-- =========================================================
+             VIEW 1: COURSE OVERVIEW
+             ========================================================= -->
+        <section id="view-overview" class="view is-active" aria-labelledby="overview-heading">
+          <div class="hero-banner">
+            <div class="hero-content">
+              <div class="eyebrow-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg>
+                <span>Self-Paced Foundation Track</span>
+              </div>
+              <h1 id="overview-heading" class="hero-title">Digital Foundations Hub</h1>
+              <p class="hero-subtitle">Introduction to Web and Mobile Applications</p>
+              <p class="hero-desc">
+                Master the practical building blocks of modern digital life—from launching your first website with no-code builders, to organizing learning on mobile apps, to understanding how Cloud, IoT, and AI power everyday tools.
+              </p>
+              <div class="hero-actions">
+                <button type="button" id="hero-cta-btn" class="btn btn-primary btn-lg">
+                  <span id="hero-cta-label">Start Learning</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </button>
+                <button type="button" class="btn btn-ghost btn-lg" data-navigate="quiz">
+                  Jump to Final Quiz
+                </button>
+              </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+              <div class="hero-orbit-card">
+                <div class="orbit-node orbit-node--1">Web</div>
+                <div class="orbit-node orbit-node--2">Mobile</div>
+                <div class="orbit-node orbit-node--3">Cloud &amp; AI</div>
+                <div class="orbit-center">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                    <path d="M2 17l10 5 10-5" />
+                    <path d="M2 12l10 5 10-5" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Three Summary Stat Cards -->
+          <div class="stats-grid" aria-label="Course statistics">
+            <article class="stat-card">
+              <div class="stat-icon stat-icon--blue" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+              </div>
+              <div class="stat-body">
+                <span class="stat-label">Modules Completed</span>
+                <span id="stat-modules-completed" class="stat-value">0 / 3</span>
+              </div>
+            </article>
+
+            <article class="stat-card">
+              <div class="stat-icon stat-icon--purple" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+              </div>
+              <div class="stat-body">
+                <span class="stat-label">Quiz Best Score</span>
+                <span id="stat-quiz-best" class="stat-value">—</span>
+              </div>
+            </article>
+
+            <article class="stat-card">
+              <div class="stat-icon stat-icon--emerald" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10" />
+                  <line x1="12" y1="20" x2="12" y2="4" />
+                  <line x1="6" y1="20" x2="6" y2="14" />
+                </svg>
+              </div>
+              <div class="stat-body">
+                <span class="stat-label">Course Progress</span>
+                <span id="stat-course-progress" class="stat-value">0%</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Course Roadmap -->
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">Course Roadmap</h2>
+              <p class="section-desc">Explore each module in sequence or jump straight to the topic you want to practice.</p>
+            </div>
+          </div>
+
+          <div class="roadmap-grid">
+            <article class="roadmap-card" data-roadmap="module-1">
+              <div class="roadmap-card-top">
+                <span class="module-pill">Module 1</span>
+                <span class="status-chip" data-status-for="module-1">Not Started</span>
+              </div>
+              <h3 class="roadmap-title">Simple Blog &amp; Portfolio Websites</h3>
+              <p class="roadmap-desc">
+                Compare WordPress, Wix, and custom HTML/CSS/JS, and walk through a 5-step launch checklist for your first site.
+              </p>
+              <div class="roadmap-meta">
+                <span>Comparator + Checklist</span>
+                <button type="button" class="btn btn-secondary btn-sm" data-navigate="module-1">Open Module</button>
+              </div>
+            </article>
+
+            <article class="roadmap-card" data-roadmap="module-2">
+              <div class="roadmap-card-top">
+                <span class="module-pill">Module 2</span>
+                <span class="status-chip" data-status-for="module-2">Not Started</span>
+              </div>
+              <h3 class="roadmap-title">Mobile Apps for Education &amp; Productivity</h3>
+              <p class="roadmap-desc">
+                Discover how mobile ecosystems accelerate active recall, note-taking, and focus across 9 curated student workflows.
+              </p>
+              <div class="roadmap-meta">
+                <span>Searchable App Directory</span>
+                <button type="button" class="btn btn-secondary btn-sm" data-navigate="module-2">Open Module</button>
+              </div>
+            </article>
+
+            <article class="roadmap-card" data-roadmap="module-3">
+              <div class="roadmap-card-top">
+                <span class="module-pill">Module 3</span>
+                <span class="status-chip" data-status-for="module-3">Not Started</span>
+              </div>
+              <h3 class="roadmap-title">Emerging Tech in Everyday Life</h3>
+              <p class="roadmap-desc">
+                Demystify Cloud Computing, IoT, and AI by flipping 9 real-world scenario cards to see the tech running behind the scenes.
+              </p>
+              <div class="roadmap-meta">
+                <span>9 Interactive 3D Cards</span>
+                <button type="button" class="btn btn-secondary btn-sm" data-navigate="module-3">Open Module</button>
+              </div>
+            </article>
+
+            <article class="roadmap-card roadmap-card--accent" data-roadmap="quiz">
+              <div class="roadmap-card-top">
+                <span class="module-pill module-pill--accent">Final Step</span>
+                <span class="status-chip" data-status-for="quiz">Not Attempted</span>
+              </div>
+              <h3 class="roadmap-title">Final Assessment &amp; Certificate</h3>
+              <p class="roadmap-desc">
+                Complete the 8-question mastery quiz with instant explanations. Score 60% or higher to unlock and print your certificate.
+              </p>
+              <div class="roadmap-meta">
+                <span>8 MCQs + PDF Certificate</span>
+                <button type="button" class="btn btn-secondary btn-sm" data-navigate="quiz">Start Quiz</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- =========================================================
+             VIEW 2: MODULE 1 — SIMPLE BLOG & PORTFOLIO WEBSITES
+             ========================================================= -->
+        <section id="view-module-1" class="view" aria-labelledby="m1-heading" hidden>
+          <div class="module-header">
+            <div class="module-header-meta">
+              <span class="module-pill">Module 1 of 3</span>
+              <span id="m1-header-status" class="status-chip" data-status-for="module-1">In Progress</span>
+            </div>
+            <h1 id="m1-heading" class="page-title">Simple Blog &amp; Portfolio Websites</h1>
+            <p class="page-subtitle">
+              Understand the trade-offs between CMS platforms, visual no-code builders, and custom-coded websites—then plan your own launch.
+            </p>
+          </div>
+
+          <!-- Concept Breakdown Cards -->
+          <div class="concept-grid">
+            <article class="card concept-card">
+              <div class="concept-badge concept-badge--cms">CMS</div>
+              <h3>Content Management Systems (WordPress)</h3>
+              <p>
+                A CMS separates your content (posts, pages, images) from your design template using a database. WordPress powers over 40% of the web with thousands of themes and plugins, giving you ownership and extensibility.
+              </p>
+            </article>
+            <article class="card concept-card">
+              <div class="concept-badge concept-badge--nocode">No-Code</div>
+              <h3>Visual Website Builders (Wix)</h3>
+              <p>
+                Drag-and-drop builders bundle hosting, security, and visual editing in one dashboard. You arrange sections directly on the canvas with zero server setup—ideal for launching a portfolio or small business fast.
+              </p>
+            </article>
+            <article class="card concept-card">
+              <div class="concept-badge concept-badge--code">Custom Code</div>
+              <h3>Hand-Coded Sites (HTML / CSS / JS)</h3>
+              <p>
+                Writing raw HTML, CSS, and JavaScript gives you total control over performance, accessibility, and custom interactions with zero platform lock-in—at the cost of building features yourself.
+              </p>
+            </article>
+          </div>
+
+          <!-- Interactive Feature A: Platform Comparator -->
+          <section class="card interactive-panel" aria-labelledby="comparator-heading">
+            <div class="panel-header">
+              <div>
+                <h2 id="comparator-heading" class="panel-title">Interactive Comparator: WordPress vs. Wix vs. Custom Code</h2>
+                <p class="panel-subtitle">Select a platform tab to inspect its profile, or switch to Side-by-Side to compare all three at once.</p>
+              </div>
+              <div class="segmented-control" role="tablist" aria-label="Platform comparison view">
+                <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-compare-tab="wordpress">WordPress</button>
+                <button type="button" class="seg-btn" role="tab" aria-selected="false" data-compare-tab="wix">Wix</button>
+                <button type="button" class="seg-btn" role="tab" aria-selected="false" data-compare-tab="custom">Custom HTML/CSS/JS</button>
+                <button type="button" class="seg-btn" role="tab" aria-selected="false" data-compare-tab="all">Side-by-Side</button>
+              </div>
+            </div>
+
+            <div id="comparator-output" class="comparator-output" role="tabpanel" aria-live="polite">
+              <!-- Populated dynamically by app.js -->
+            </div>
+          </section>
+
+          <!-- Interactive Feature B: 5-Step Website Launch Checklist -->
+          <section class="card interactive-panel" aria-labelledby="checklist-heading">
+            <div class="panel-header panel-header--compact">
+              <div>
+                <h2 id="checklist-heading" class="panel-title">5-Step Website Launch Checklist</h2>
+                <p class="panel-subtitle">Track your readiness before going live. Your progress saves automatically.</p>
+              </div>
+              <div class="checklist-counter-wrap">
+                <span id="checklist-counter" class="counter-pill">0 / 5 completed</span>
+              </div>
+            </div>
+
+            <ul id="launch-checklist" class="checklist-list">
+              <!-- Populated dynamically by app.js -->
+            </ul>
+          </section>
+
+          <!-- Module Completion Footer -->
+          <footer class="module-footer">
+            <button type="button" class="btn btn-complete" data-toggle-complete="module-1" aria-pressed="false">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Mark Module 1 Complete</span>
+            </button>
+            <button type="button" class="btn btn-primary" data-navigate="module-2">
+              <span>Next: Module 2</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </footer>
+        </section>
+
+        <!-- =========================================================
+             VIEW 3: MODULE 2 — MOBILE APPS FOR EDUCATION & PRODUCTIVITY
+             ========================================================= -->
+        <section id="view-module-2" class="view" aria-labelledby="m2-heading" hidden>
+          <div class="module-header">
+            <div class="module-header-meta">
+              <span class="module-pill">Module 2 of 3</span>
+              <span class="status-chip" data-status-for="module-2">In Progress</span>
+            </div>
+            <h1 id="m2-heading" class="page-title">Mobile Apps for Education &amp; Productivity</h1>
+            <p class="page-subtitle">
+              Turn smartphones and tablets from distraction engines into structured study, note-taking, and time-management systems.
+            </p>
+          </div>
+
+          <!-- Mobile Ecosystem Pillars -->
+          <div class="concept-grid">
+            <article class="card concept-card">
+              <div class="concept-badge concept-badge--cms">Active Learning</div>
+              <h3>Micro-Sessions &amp; Spaced Repetition</h3>
+              <p>
+                Mobile apps turn 10-minute commutes into high-retention review sessions using flashcard scheduling, bite-sized quizzes, and audio lessons synced across devices.
+              </p>
+            </article>
+            <article class="card concept-card">
+              <div class="concept-badge concept-badge--nocode">Organization</div>
+              <h3>Centralized Second Brains</h3>
+              <p>
+                Cloud-backed note tools keep lecture outlines, PDFs, checklists, and class calendars searchable in one place—preventing scattered screenshots and lost links.
+              </p>
+            </article>
+            <article class="card concept-card">
+              <div class="concept-badge concept-badge--code">Focus</div>
+              <h3>Intentional Attention Loops</h3>
+              <p>
+                Focus timers, visual habit streaks, and quick-capture task inboxes reduce decision fatigue so you spend less time planning and more time finishing deep work.
+              </p>
+            </article>
+          </div>
+
+          <!-- Interactive Feature: Searchable & Filterable App Directory -->
+          <section class="card interactive-panel" aria-labelledby="directory-heading">
+            <div class="panel-header">
+              <div>
+                <h2 id="directory-heading" class="panel-title">Curated Student App Directory</h2>
+                <p class="panel-subtitle">Filter by category or search by keyword, then click <strong>View Use Case</strong> on any app for a practical student workflow.</p>
+              </div>
+              <span id="app-count-pill" class="counter-pill">9 apps shown</span>
+            </div>
+
+            <div class="directory-toolbar">
+              <div class="filter-pills" role="group" aria-label="Filter apps by category">
+                <button type="button" class="filter-pill is-active" data-app-filter="All">All</button>
+                <button type="button" class="filter-pill" data-app-filter="Education & Courses">Education &amp; Courses</button>
+                <button type="button" class="filter-pill" data-app-filter="Note-Taking">Note-Taking</button>
+                <button type="button" class="filter-pill" data-app-filter="Focus & Tasks">Focus &amp; Tasks</button>
+              </div>
+
+              <div class="search-box">
+                <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <label for="app-search-input" class="sr-only">Search apps</label>
+                <input
+                  type="search"
+                  id="app-search-input"
+                  class="search-input"
+                  placeholder="Search apps, skills, or platforms..."
+                  autocomplete="off"
+                />
+              </div>
+            </div>
+
+            <div id="app-directory-grid" class="app-grid">
+              <!-- Populated dynamically by app.js -->
+            </div>
+          </section>
+
+          <footer class="module-footer">
+            <button type="button" class="btn btn-complete" data-toggle-complete="module-2" aria-pressed="false">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Mark Module 2 Complete</span>
+            </button>
+            <button type="button" class="btn btn-primary" data-navigate="module-3">
+              <span>Next: Module 3</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </footer>
+        </section>
+
+        <!-- =========================================================
+             VIEW 4: MODULE 3 — EMERGING TECHNOLOGIES (CLOUD, IOT, AI)
+             ========================================================= -->
+        <section id="view-module-3" class="view" aria-labelledby="m3-heading" hidden>
+          <div class="module-header">
+            <div class="module-header-meta">
+              <span class="module-pill">Module 3 of 3</span>
+              <span class="status-chip" data-status-for="module-3">In Progress</span>
+            </div>
+            <h1 id="m3-heading" class="page-title">Emerging Technologies in Everyday Life</h1>
+            <p class="page-subtitle">
+              See how Cloud Computing, the Internet of Things (IoT), and Artificial Intelligence work together behind familiar daily routines.
+            </p>
+          </div>
+
+          <!-- Plain-English Intro Cards -->
+          <div class="concept-grid">
+            <article class="card concept-card">
+              <div class="concept-badge concept-badge--cloud">Cloud Computing</div>
+              <h3>On-Demand Computing Over the Internet</h3>
+              <p>
+                Instead of storing every file and running heavy software on your own laptop, cloud providers host servers in global data centers—giving you instant backup, sync, and multi-user collaboration anywhere.
+              </p>
+            </article>
+            <article class="card concept-card">
+              <div class="concept-badge concept-badge--iot">Internet of Things (IoT)</div>
+              <h3>Everyday Objects Connected With Sensors</h3>
+              <p>
+                IoT embeds tiny sensors, chips, and Wi-Fi or Bluetooth radios into physical objects—watches, thermostats, light bulbs, and transit trackers—so they measure the real world and act on data automatically.
+              </p>
+            </article>
+            <article class="card concept-card">
+              <div class="concept-badge concept-badge--ai">Artificial Intelligence (AI)</div>
+              <h3>Software That Learns Patterns &amp; Predicts</h3>
+              <p>
+                AI models analyze large amounts of text, audio, images, or behavior to recognize patterns, make smart recommendations, translate speech, or forecast outcomes without rigid step-by-step rules.
+              </p>
+            </article>
+          </div>
+
+          <!-- Interactive Feature: Filterable 3D Flip Cards -->
+          <section class="card interactive-panel" aria-labelledby="flip-heading">
+            <div class="panel-header">
+              <div>
+                <h2 id="flip-heading" class="panel-title">Everyday Tech Uncovered: 3D Flip Cards</h2>
+                <p class="panel-subtitle">Click any card (or press Enter / Space) to reveal the technology powering that everyday scenario.</p>
+              </div>
+              <span id="flip-count-pill" class="counter-pill">9 scenarios</span>
+            </div>
+
+            <div class="filter-pills" role="group" aria-label="Filter scenario cards by technology">
+              <button type="button" class="filter-pill is-active" data-tech-filter="All">All</button>
+              <button type="button" class="filter-pill" data-tech-filter="Cloud Computing">Cloud Computing</button>
+              <button type="button" class="filter-pill" data-tech-filter="IoT">IoT</button>
+              <button type="button" class="filter-pill" data-tech-filter="AI">AI</button>
+            </div>
+
+            <div id="flip-cards-grid" class="flip-grid">
+              <!-- Populated dynamically by app.js -->
+            </div>
+          </section>
+
+          <footer class="module-footer">
+            <button type="button" class="btn btn-complete" data-toggle-complete="module-3" aria-pressed="false">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Mark Module 3 Complete</span>
+            </button>
+            <button type="button" class="btn btn-primary" data-navigate="quiz">
+              <span>Take Final Quiz</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </footer>
+        </section>
+
+        <!-- =========================================================
+             VIEW 5: FINAL ASSESSMENT & CERTIFICATE GENERATOR
+             ========================================================= -->
+        <section id="view-quiz" class="view" aria-labelledby="quiz-heading" hidden>
+          <div class="module-header no-print">
+            <div class="module-header-meta">
+              <span class="module-pill module-pill--accent">Final Assessment</span>
+              <span class="status-chip" data-status-for="quiz">Not Attempted</span>
+            </div>
+            <h1 id="quiz-heading" class="page-title">Final Mastery Quiz &amp; Certificate</h1>
+            <p class="page-subtitle">
+              Answer 8 questions across website builders, mobile productivity tools, and Cloud, IoT &amp; AI. Score 60% or higher (5/8) to unlock your printable certificate.
+            </p>
+          </div>
+
+          <!-- Focused Quiz Container (centered max-width: 700px) -->
+          <div class="quiz-focus-shell no-print">
+            <!-- Live Quiz Score & Progress Bar -->
+            <div class="card quiz-status-bar" aria-live="polite">
+              <div class="quiz-status-top">
+                <div class="quiz-stats-group">
+                  <div class="quiz-stat">
+                    <span class="quiz-stat-label">Answered</span>
+                    <strong id="quiz-answered-count" class="quiz-stat-val">0 / 8</strong>
+                  </div>
+                  <div class="quiz-stat">
+                    <span class="quiz-stat-label">Current Score</span>
+                    <strong id="quiz-current-score" class="quiz-stat-val">0%</strong>
+                  </div>
+                  <div class="quiz-stat">
+                    <span class="quiz-stat-label">Best Score</span>
+                    <strong id="quiz-best-score" class="quiz-stat-val">—</strong>
+                  </div>
+                </div>
+                <button type="button" id="retake-quiz-btn" class="btn btn-secondary btn-sm">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="1 4 1 10 7 10" />
+                    <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10" />
+                  </svg>
+                  <span>Retake Quiz</span>
+                </button>
+              </div>
+              <div class="quiz-top-progress" aria-hidden="true">
+                <div id="quiz-progress-fill" class="quiz-top-progress-fill" style="width: 0%;"></div>
+              </div>
+            </div>
+
+            <!-- Quiz Questions Container -->
+            <div id="quiz-questions-list" class="quiz-list">
+              <!-- Populated dynamically by app.js -->
+            </div>
+
+            <!-- Quiz Completion Summary Banner (appears once all 8 answered) -->
+            <div id="quiz-summary-banner" class="card quiz-summary" hidden aria-live="polite">
+              <div id="quiz-summary-content"></div>
+            </div>
+          </div>
+
+          <!-- Certificate Generator Section -->
+          <section id="certificate-section" class="card certificate-panel" aria-labelledby="cert-heading">
+            <div class="cert-controls no-print">
+              <div>
+                <h2 id="cert-heading" class="panel-title">Course Completion Certificate</h2>
+                <p id="cert-lock-note" class="panel-subtitle">
+                  Score at least 60% (5 out of 8) on the Final Quiz to unlock your personalized certificate.
+                </p>
+              </div>
+
+              <div id="cert-unlocked-controls" class="cert-form" hidden>
+                <div class="cert-input-group">
+                  <label for="cert-name-input" class="input-label">Full Name on Certificate</label>
+                  <input
+                    type="text"
+                    id="cert-name-input"
+                    class="text-input"
+                    placeholder="Enter your full name (e.g., Alex Morgan)"
+                    maxlength="60"
+                    autocomplete="name"
+                  />
+                </div>
+                <button type="button" id="print-cert-btn" class="btn btn-primary">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 6 2 18 2 18 9" />
+                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                    <rect x="6" y="14" width="12" height="8" />
+                  </svg>
+                  <span>Print / Save Certificate as PDF</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Congratulations Unlock Banner (shown once 60%+ achieved) -->
+            <div id="cert-congrats-banner" class="cert-congrats-banner no-print" hidden aria-live="polite">
+              <div class="cert-congrats-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                  <path d="M4 22h16" />
+                  <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+                  <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+                </svg>
+              </div>
+              <div class="cert-congrats-body">
+                <div class="cert-congrats-top">
+                  <span class="cert-congrats-pill">Certificate Unlocked</span>
+                  <h3 class="cert-congrats-title">Congratulations! You earned your course certificate!</h3>
+                </div>
+                <p id="cert-congrats-text" class="cert-congrats-desc">
+                  Outstanding work completing the Final Mastery Quiz. Your personalized certificate with official seal &amp; signature is ready to print or save as PDF.
+                </p>
+              </div>
+              <button type="button" id="replay-celebration-btn" class="btn btn-secondary btn-sm cert-celebrate-btn">
+                Celebrate
+              </button>
+            </div>
+
+            <!-- Printable Certificate Sheet -->
+            <div id="certificate-preview-wrap" class="certificate-preview-wrap is-locked">
+              <div id="printable-certificate" class="certificate-sheet" aria-label="Certificate preview">
+                <div class="cert-border-inner">
+                  <div class="cert-top-badge">
+                    <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="logo" alt="" class="cert-logo-img" aria-hidden="true" />
+                    <span>DIGITAL FOUNDATIONS HUB</span>
+                  </div>
+
+                  <p class="cert-kicker">CERTIFICATE OF COMPLETION</p>
+                  <p class="cert-presents">This certifies that</p>
+                  <h3 id="cert-preview-name" class="cert-recipient">Your Full Name</h3>
+                  <p class="cert-body-copy">
+                    has successfully completed the foundational curriculum and passed the final assessment for
+                  </p>
+                  <p class="cert-course-name">Introduction to Web and Mobile Applications</p>
+
+                  <div class="cert-meta-row">
+                    <div class="cert-meta-block">
+                      <span class="cert-meta-label">Assessment Score</span>
+                      <strong id="cert-preview-score" class="cert-meta-value">—</strong>
+                    </div>
+
+                    <div class="cert-meta-block">
+                      <span class="cert-meta-label">Date Issued</span>
+                      <strong id="cert-preview-date" class="cert-meta-value">—</strong>
+                    </div>
+
+                    <!-- Official Company Stamp -->
+                    <div class="cert-company-stamp" aria-label="Official company seal of Digital Foundations Hub">
+                      <svg class="cert-stamp-svg" viewBox="0 0 140 140" role="img" aria-hidden="true">
+                        <defs>
+                          <path id="cert-stamp-top-arc" d="M 21,70 A 49,49 0 0,1 119,70" />
+                          <path id="cert-stamp-bot-arc" d="M 16,70 A 54,54 0 0,0 124,70" />
+                        </defs>
+                        <circle cx="70" cy="70" r="64" fill="rgba(79, 70, 229, 0.04)" stroke="#4F46E5" stroke-width="2.2" />
+                        <circle cx="70" cy="70" r="58" fill="none" stroke="#4F46E5" stroke-width="1" stroke-dasharray="3 2.5" />
+                        <circle cx="70" cy="70" r="35" fill="none" stroke="#4F46E5" stroke-width="1.4" />
+                        <text class="cert-stamp-arc-text">
+                          <textPath href="#cert-stamp-top-arc" startOffset="50%" text-anchor="middle">DIGITAL FOUNDATIONS HUB</textPath>
+                        </text>
+                        <text class="cert-stamp-arc-text">
+                          <textPath href="#cert-stamp-bot-arc" startOffset="50%" text-anchor="middle">• OFFICIAL SEAL •</textPath>
+                        </text>
+                        <path d="M70 46L54 54l16 8 16-8-16-8z" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linejoin="round" />
+                        <path d="M54 62l16 8 16-8" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <text x="70" y="83" text-anchor="middle" class="cert-stamp-center-title">VERIFIED</text>
+                        <text x="70" y="94" text-anchor="middle" class="cert-stamp-center-sub">LEARNING HUB</text>
+                      </svg>
+                    </div>
+
+                    <!-- Authorized Signature -->
+                    <div class="cert-signature-block">
+                      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="signature" alt="Authorized signature of Anand" class="cert-signature-img" />
+                      <div class="cert-signature-line"></div>
+                      <strong class="cert-signature-name">Anand</strong>
+                      <span class="cert-signature-role">Director • Digital Foundations Hub</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Lock Overlay (hidden once unlocked) -->
+              <div id="cert-lock-overlay" class="cert-lock-overlay no-print">
+                <div class="cert-lock-badge">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                  </svg>
+                  <span>Locked — Score 60%+ on the quiz above to unlock</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certificate Download Actions (shown below unlocked certificate) -->
+            <div id="cert-download-actions" class="cert-download-actions no-print" hidden>
+              <button type="button" id="download-cert-btn" class="btn btn-primary btn-lg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span>Download Certificate</span>
+              </button>
+              <button type="button" id="download-pdf-btn" class="btn btn-secondary btn-lg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 6 2 18 2 18 9" />
+                  <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                  <rect x="6" y="14" width="12" height="8" />
+                </svg>
+                <span>Save / Print as PDF</span>
+              </button>
+            </div>
+          </section>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- =========================================================
+       MODULE 2: APP USE CASE MODAL
+       ========================================================= -->
+  <div id="use-case-modal" class="modal-backdrop no-print" hidden role="dialog" aria-modal="true" aria-labelledby="modal-app-name">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <span id="modal-app-category" class="module-pill">Category</span>
+          <h2 id="modal-app-name" class="modal-title">App Name</h2>
+        </div>
+        <button type="button" id="modal-close-btn" class="icon-btn" aria-label="Close use case dialog">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p id="modal-app-summary" class="modal-summary"></p>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Practical Student Workflow</h3>
+          <ol id="modal-workflow-steps" class="workflow-steps"></ol>
+        </div>
+        <div class="modal-tip">
+          <strong>Pro Tip:</strong> <span id="modal-pro-tip"></span>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <div id="modal-platforms" class="platform-tags"></div>
+        <button type="button" id="modal-done-btn" class="btn btn-primary btn-sm">Got It</button>
+      </div>
+    </div>
+  </div>
+  </div><!-- /#portal-wrapper -->
+
+  <!-- Live toast notification for feedback (reset, complete, etc.) -->
+  <div id="toast" class="toast no-print" role="status" aria-live="polite" hidden></div>
+
+  <!-- Confetti celebration layer -->
+  <div id="confetti-layer" class="confetti-layer no-print" aria-hidden="true"></div>
+</body>
+</html>
